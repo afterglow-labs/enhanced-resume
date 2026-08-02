@@ -8,6 +8,7 @@
           {
             "type": "command",
             "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh\"",
+            "commandWindows": "python -c \"import os,runpy,sys; r=os.environ.get('PLUGIN_ROOT') or os.environ.get('CLAUDE_PLUGIN_ROOT'); sys.argv=['ervault','hook-session-start']; runpy.run_path(os.path.join(r,'bin','ervault'),run_name='__main__')\"",
             "timeout": 10
           }
         ]
